@@ -1,0 +1,7 @@
+-r requirements.txt
+matplotlib
+seaborn
+jupyter
+nbformat
+pytest
+lxml
