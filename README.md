@@ -1,4 +1,4 @@
-# Phishing URL Detector (BYOP 2026, DSG IIT Roorkee)
+# Phishing URL Detector 
 
 Machine learning on the **text of a URL only** (a link is never opened), plus a time-drift test:
 train on 2020 URLs (Mendeley), test on 2024-25 URLs (URL-Phish).
@@ -55,10 +55,3 @@ No license has been chosen for this repository's own code yet; add one (for exam
 ## Limits
 URL-only models miss phishing on legitimate platforms and flag some genuine long https links; the two datasets differ in more than time; models are untuned; the demo is a research prototype, not a security tool.
 
-## Status
-- [x] 5-8 Dec: data import, de-duplication, EDA
-- [x] 11-14 Dec: feature extractor + first models
-- [x] 17-19 Dec: proper evaluation
-- [x] 23-28 Dec: drift experiment (done early)
-- [x] Streamlit demo (optional item, done early)
-- [ ] README polish, final report, presentation (your part)
